@@ -1,0 +1,22 @@
+# Node
+node_modules/
+dist/
+
+# Go
+*.exe
+*.out
+*.test
+vendor/
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# env
+.env
+
+# logs
+*.log
